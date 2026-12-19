@@ -32,4 +32,9 @@ public class AppTest {
     public void testDivisionByZero() {
         assertThrows(ArithmeticException.class, () -> calc.divide(10, 0));
     }
+
+    @Test
+public void testModulus() {
+    assertEquals(1, calc.modulus(10, 3));
+}
 }
